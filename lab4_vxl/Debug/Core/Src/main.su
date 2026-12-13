@@ -1,0 +1,16 @@
+main.c:59:6:Task1	8	static
+main.c:64:6:Task2	8	static
+main.c:69:6:Task3	8	static
+main.c:74:6:Task4	8	static
+main.c:79:6:Task5	8	static
+main.c:85:6:Task10ms	8	static
+main.c:91:6:Timeout1	8	static
+main.c:97:6:Timeout2	8	static
+main.c:103:6:TaskToDelete	8	static
+main.c:112:13:MX_USART1_UART_Init	8	static
+main.c:133:5:main	16	static
+main.c:217:6:SystemClock_Config	72	static
+main.c:254:13:MX_TIM2_Init	32	static
+main.c:299:13:MX_GPIO_Init	32	static
+main.c:316:6:HAL_TIM_PeriodElapsedCallback	16	static
+main.c:331:6:Error_Handler	4	static,ignoring_inline_asm

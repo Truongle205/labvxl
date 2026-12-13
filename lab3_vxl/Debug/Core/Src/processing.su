@@ -1,0 +1,7 @@
+processing.c:15:6:disableAllLeds	8	static
+processing.c:41:6:INIT_MODE	8	static
+processing.c:52:6:normalMode	8	static
+processing.c:158:6:changeTimeRedMode	8	static
+processing.c:170:6:changeTimeAmberMode	8	static
+processing.c:180:6:changeTimeGreenMode	8	static
+processing.c:191:6:fsm	8	static

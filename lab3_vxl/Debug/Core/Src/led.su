@@ -1,0 +1,7 @@
+led.c:26:6:setSEG	24	static
+led.c:41:6:setValueSEG0	40	static
+led.c:46:6:setValueSEG1	40	static
+led.c:51:6:setValueSEG2	40	static
+led.c:56:6:setValueSEG3	40	static
+led.c:62:6:displayrow	16	static
+led.c:67:6:displaycol	16	static
